@@ -1,5 +1,7 @@
 # FlexRadio Power Control (RPi GPIO Relay via Streamlit)
 
+> **⚠️ ARCHIVED / INACTIVE:** This project is no longer maintained. It is kept for reference only and may contain outdated or insecure code. Please do not use it in production.
+
 A modern web interface for controlling relays on a Raspberry Pi 5 to manage FlexRadio power, built with Streamlit. This application is designed for secure remote access over a VPN (like Tailscale) and includes robust logging and exception handling.
 
 ## Features
